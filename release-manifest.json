@@ -2,6 +2,218 @@
   "manifestVersion": 1,
   "releases": [
     {
+      "id": "0.1.0-beta.2-audio",
+      "channel": "beta",
+      "qualified": false,
+      "hardwareModel": "GL-C-015WL-D",
+      "architecture": "esp32",
+      "flashBytes": 4194304,
+      "sourceProfiles": [
+        {
+          "version": "16.0.1",
+          "brand": "WLED",
+          "product": "FOSS",
+          "appSlotBytes": 1572864
+        },
+        {
+          "version": "0.15.4",
+          "brand": "GLEDOPTO",
+          "product": "GLEDOPTO",
+          "appSlotBytes": 1572864,
+          "settingsChanges": [
+            {
+              "path": "vid",
+              "kind": "changed"
+            },
+            {
+              "path": "id.inv",
+              "kind": "removed"
+            },
+            {
+              "path": "nw.linked_remote",
+              "kind": "removed"
+            },
+            {
+              "path": "hw.led.ledma",
+              "kind": "removed"
+            },
+            {
+              "path": "hw.led.ld",
+              "kind": "removed"
+            },
+            {
+              "path": "hw.led.prl",
+              "kind": "removed"
+            },
+            {
+              "path": "light.tr.mode",
+              "kind": "removed"
+            },
+            {
+              "path": "light.tr.fx",
+              "kind": "removed"
+            },
+            {
+              "path": "light.tr.pal",
+              "kind": "removed"
+            },
+            {
+              "path": "if.mqtt",
+              "kind": "removed",
+              "feature": "mqtt"
+            },
+            {
+              "path": "if.hue",
+              "kind": "removed",
+              "feature": "hue"
+            },
+            {
+              "path": "if.va",
+              "kind": "removed",
+              "feature": "alexa"
+            },
+            {
+              "path": "hw.ir.pin",
+              "kind": "removed",
+              "feature": "ir"
+            },
+            {
+              "path": "hw.ir.type",
+              "kind": "removed",
+              "feature": "ir"
+            },
+            {
+              "path": "nw.espnow",
+              "kind": "removed",
+              "feature": "espnow"
+            },
+            {
+              "path": "if.sync.espnow",
+              "kind": "removed",
+              "feature": "espnow"
+            }
+          ]
+        }
+      ],
+      "wledVersion": "16.0.1",
+      "usermodVersion": "0.1.0",
+      "protocolVersion": 1,
+      "buildId": "boardsesh-ble-json-0.1.0-beta.2-audio",
+      "audio": true,
+      "imageBytes": 1345360,
+      "appSlotBytes": 1572864,
+      "url": "https://github.com/boardsesh/wled-usermod-ble-json/releases/download/0.1.0-beta.2/wled-16.0.1-boardsesh_ble_audio.bin",
+      "sha256": "c592052b6c4c60f103134285d78870ae5a1172b8890cf886bab946029bacc93d",
+      "firmwareSourceCommit": "e7da7badefe7fbb4f2fd95afc4b28240d97574c6",
+      "buildWorkflowRun": "https://github.com/boardsesh/wled-usermod-ble-json/actions/runs/48401437817"
+    },
+    {
+      "id": "0.1.0-beta.2-no-audio",
+      "channel": "beta",
+      "qualified": false,
+      "hardwareModel": "GL-C-015WL-D",
+      "architecture": "esp32",
+      "flashBytes": 4194304,
+      "sourceProfiles": [
+        {
+          "version": "16.0.1",
+          "brand": "WLED",
+          "product": "FOSS",
+          "appSlotBytes": 1572864
+        },
+        {
+          "version": "0.15.4",
+          "brand": "GLEDOPTO",
+          "product": "GLEDOPTO",
+          "appSlotBytes": 1572864,
+          "settingsChanges": [
+            {
+              "path": "vid",
+              "kind": "changed"
+            },
+            {
+              "path": "id.inv",
+              "kind": "removed"
+            },
+            {
+              "path": "nw.linked_remote",
+              "kind": "removed"
+            },
+            {
+              "path": "hw.led.ledma",
+              "kind": "removed"
+            },
+            {
+              "path": "hw.led.ld",
+              "kind": "removed"
+            },
+            {
+              "path": "hw.led.prl",
+              "kind": "removed"
+            },
+            {
+              "path": "light.tr.mode",
+              "kind": "removed"
+            },
+            {
+              "path": "light.tr.fx",
+              "kind": "removed"
+            },
+            {
+              "path": "light.tr.pal",
+              "kind": "removed"
+            },
+            {
+              "path": "if.mqtt",
+              "kind": "removed",
+              "feature": "mqtt"
+            },
+            {
+              "path": "if.hue",
+              "kind": "removed",
+              "feature": "hue"
+            },
+            {
+              "path": "if.va",
+              "kind": "removed",
+              "feature": "alexa"
+            },
+            {
+              "path": "hw.ir.pin",
+              "kind": "removed",
+              "feature": "ir"
+            },
+            {
+              "path": "hw.ir.type",
+              "kind": "removed",
+              "feature": "ir"
+            },
+            {
+              "path": "nw.espnow",
+              "kind": "removed",
+              "feature": "espnow"
+            },
+            {
+              "path": "if.sync.espnow",
+              "kind": "removed",
+              "feature": "espnow"
+            }
+          ]
+        }
+      ],
+      "wledVersion": "16.0.1",
+      "usermodVersion": "0.1.0",
+      "protocolVersion": 1,
+      "buildId": "boardsesh-ble-json-0.1.0-beta.2-no-audio",
+      "audio": false,
+      "imageBytes": 1306256,
+      "appSlotBytes": 1572864,
+      "url": "https://github.com/boardsesh/wled-usermod-ble-json/releases/download/0.1.0-beta.2/wled-16.0.1-boardsesh_ble_no_audio.bin",
+      "sha256": "3bc9e1e2a2d1e9c2bfadaa7cd9c6fd63f8c2a5839782348f986a6d87b91b6b47",
+      "firmwareSourceCommit": "e7da7badefe7fbb4f2fd95afc4b28240d97574c6",
+      "buildWorkflowRun": "https://github.com/boardsesh/wled-usermod-ble-json/actions/runs/48401437817"
+    },
+    {
       "id": "0.1.0-beta.1-audio",
       "channel": "beta",
       "qualified": false,
