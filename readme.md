@@ -4,12 +4,13 @@ WLED runtime lighting control over direct BLE GATT. Independent external usermod
 no WLED core edits. Protocol: [protocol.md](protocol.md).
 
 **Opt-in beta firmware. Hardware, factory OTA and real-phone qualification is not complete.**
-[Beta 0.1.0-beta.1](https://github.com/boardsesh/wled-usermod-ble-json/releases/tag/0.1.0-beta.1)
+[Beta 0.1.0-beta.2](https://github.com/boardsesh/wled-usermod-ble-json/releases/tag/0.1.0-beta.2)
 can be installed by the wall owner through Boardsesh after explicitly accepting
-beta testing and confirming the controller model. The first beta accepts only a
-Gledopto GL-C-015WL-D with classic ESP32, 4 MB flash, and stock WLED 16.0.1
-(`/json/info` brand `WLED`, product `FOSS`). Other factory/custom builds remain
-unsupported until a matching source profile is added. A successful compilation
+beta testing and confirming the controller model. Beta.2 accepts a Gledopto
+GL-C-015WL-D with classic ESP32, 4 MB flash, running either stock WLED 16.0.1
+(`/json/info` brand `WLED`, product `FOSS`) or measured factory WLED 0.15.4
+(brand and product `GLEDOPTO`). Other factory/custom builds remain unsupported
+until a matching source profile is added. A successful compilation
 does not establish OTA safety. Export the configuration/preset backup before
 installing; interrupted installation or changed settings may require recovery.
 
