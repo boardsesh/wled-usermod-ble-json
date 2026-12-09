@@ -4,12 +4,13 @@ WLED runtime lighting control over direct BLE GATT. Independent external usermod
 no WLED core edits. Protocol: [protocol.md](protocol.md).
 
 **Opt-in beta firmware. Hardware, factory OTA and real-phone qualification is not complete.**
-[Beta 0.1.0-beta.1](https://github.com/boardsesh/wled-usermod-ble-json/releases/tag/0.1.0-beta.1)
+[Beta 0.1.0-beta.2](https://github.com/boardsesh/wled-usermod-ble-json/releases/tag/0.1.0-beta.2)
 can be installed by the wall owner through Boardsesh after explicitly accepting
-beta testing and confirming the controller model. The first beta accepts only a
-Gledopto GL-C-015WL-D with classic ESP32, 4 MB flash, and stock WLED 16.0.1
-(`/json/info` brand `WLED`, product `FOSS`). Other factory/custom builds remain
-unsupported until a matching source profile is added. A successful compilation
+beta testing and confirming the controller model. Beta.2 accepts a Gledopto
+GL-C-015WL-D with classic ESP32, 4 MB flash, running either stock WLED 16.0.1
+(`/json/info` brand `WLED`, product `FOSS`) or measured factory WLED 0.15.4
+(brand and product `GLEDOPTO`). Other factory/custom builds remain unsupported
+until a matching source profile is added. A successful compilation
 does not establish OTA safety. Export the configuration/preset backup before
 installing; interrupted installation or changed settings may require recovery.
 
@@ -17,6 +18,24 @@ The manifest identifies these releases as `channel: "beta", qualified: false`.
 Neither the beta label nor owner consent claims hardware qualification. Audio is
 preferred; the separately labeled no-audio fallback needs additional owner consent.
 Boardsesh clients that only accept qualified releases keep installation disabled.
+
+## Source profiles
+
+A release is offered only to controllers whose `/json/info` matches one of its
+`sourceProfiles`. Measured profiles live in [`profiles/`](profiles/), ready to copy
+into a release entry:
+
+- [`gledopto-factory-0.15.4.json`](profiles/gledopto-factory-0.15.4.json): the
+  firmware a GL-C-015WL-D ships with (`ver` `0.15.4`, brand and product
+  `GLEDOPTO`). Its `settingsChanges` list the keys WLED 16.0.1 and these builds
+  drop or change, so the app's settings check expects them. Measured on a real
+  unit: factory flash restored, then an `/update` upload over `WLED-AP`. The audio
+  and no-audio builds left an identical `cfg.json` and `presets.json`, so one list
+  covers both.
+
+Add it only to releases built with `-D WLED_USE_SHARED_RMT` (from `c749044` on).
+`0.1.0-beta.1` boot-loops on this controller, and adding the profile there would
+offer it to every factory GL-C-015WL-D.
 
 ## Use in another WLED build
 
