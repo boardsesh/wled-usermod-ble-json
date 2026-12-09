@@ -1,0 +1,24 @@
+{
+  "version": "0.15.4",
+  "brand": "GLEDOPTO",
+  "product": "GLEDOPTO",
+  "appSlotBytes": 1572864,
+  "settingsChanges": [
+    { "path": "vid", "kind": "changed" },
+    { "path": "id.inv", "kind": "removed" },
+    { "path": "nw.linked_remote", "kind": "removed" },
+    { "path": "hw.led.ledma", "kind": "removed" },
+    { "path": "hw.led.ld", "kind": "removed" },
+    { "path": "hw.led.prl", "kind": "removed" },
+    { "path": "light.tr.mode", "kind": "removed" },
+    { "path": "light.tr.fx", "kind": "removed" },
+    { "path": "light.tr.pal", "kind": "removed" },
+    { "path": "if.mqtt", "kind": "removed", "feature": "mqtt" },
+    { "path": "if.hue", "kind": "removed", "feature": "hue" },
+    { "path": "if.va", "kind": "removed", "feature": "alexa" },
+    { "path": "hw.ir.pin", "kind": "removed", "feature": "ir" },
+    { "path": "hw.ir.type", "kind": "removed", "feature": "ir" },
+    { "path": "nw.espnow", "kind": "removed", "feature": "espnow" },
+    { "path": "if.sync.espnow", "kind": "removed", "feature": "espnow" }
+  ]
+}

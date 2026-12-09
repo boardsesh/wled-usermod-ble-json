@@ -18,6 +18,24 @@ Neither the beta label nor owner consent claims hardware qualification. Audio is
 preferred; the separately labeled no-audio fallback needs additional owner consent.
 Boardsesh clients that only accept qualified releases keep installation disabled.
 
+## Source profiles
+
+A release is offered only to controllers whose `/json/info` matches one of its
+`sourceProfiles`. Measured profiles live in [`profiles/`](profiles/), ready to copy
+into a release entry:
+
+- [`gledopto-factory-0.15.4.json`](profiles/gledopto-factory-0.15.4.json): the
+  firmware a GL-C-015WL-D ships with (`ver` `0.15.4`, brand and product
+  `GLEDOPTO`). Its `settingsChanges` list the keys WLED 16.0.1 and these builds
+  drop or change, so the app's settings check expects them. Measured on a real
+  unit: factory flash restored, then an `/update` upload over `WLED-AP`. The audio
+  and no-audio builds left an identical `cfg.json` and `presets.json`, so one list
+  covers both.
+
+Add it only to releases built with `-D WLED_USE_SHARED_RMT` (from `c749044` on).
+`0.1.0-beta.1` boot-loops on this controller, and adding the profile there would
+offer it to every factory GL-C-015WL-D.
+
 ## Use in another WLED build
 
 Pinned baseline: WLED 16.0.1, commit `29b389df1c1aaec6ff53aea742d17063b985906c`.
